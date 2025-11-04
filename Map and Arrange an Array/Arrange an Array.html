@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Arrange an Array</title>
+    </head>
+    <body>
+        <button onclick="ascending()">Ascending Order</button>
+        <button onclick="descending()">Descending Order</button>
+        <p id="result"></p>
+        <script>
+            var points =[67,34,90,62];
+            document.getElementById("result").innerHTML =points;
+            function ascending(){
+                points.sort(function(a,b){ return a-b});
+                document.getElementById("result").innerHTML =points;
+            }
+            function descending(){
+                points.sort(function(a,b){return b-a});
+                document.getElementById("result").innerHTML =points;
+            }
+        </script>
+    </body>
+</html>
